@@ -1,0 +1,170 @@
+/* === Global Styles === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* === Main Layout === */
+.main {
+  width: 90%;
+  max-width: 800px;
+  padding: 1rem;
+  position: relative;
+}
+
+/* === Categories Grid === */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.categories > div {
+  background: #fff;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.categories > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.categories h1 {
+  font-size: 1.2rem;
+  margin-bottom: 0.4rem;
+  color: #2c3e50;
+}
+
+.categories p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #4a90e2;
+}
+
+/* === Category Colors === */
+.grosries { border-top: 4px solid #ffb347; }
+.shopping { border-top: 4px solid #4a90e2; }
+.medical { border-top: 4px solid #ff6b6b; }
+.food { border-top: 4px solid #20bf6b; }
+.other { border-top: 4px solid #9b59b6; }
+
+/* === Footer Add Button === */
+footer {
+  position: fixed;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+footer button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+footer button:hover {
+  background: #357ab8;
+  transform: scale(1.05);
+}
+
+/* === Popup Details Form === */
+.details {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  background: #fff;
+  width: 90%;
+  max-width: 350px;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  z-index: 10;
+  transition: 0.3s ease-in-out;
+}
+
+.details.active {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.details p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.details input,
+.details select {
+  width: 100%;
+  padding: 0.7rem;
+  margin: 0.5rem 0 1rem 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.details input:focus,
+.details select:focus {
+  border-color: #4a90e2;
+}
+
+.details button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.details button:hover {
+  background: #357ab8;
+}
+
+/* === Overlay Background === */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}

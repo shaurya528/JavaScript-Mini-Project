@@ -1,0 +1,91 @@
+body {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb); 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .main {
+    background: white;                
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); 
+    border-radius: 15px;
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+  }
+  
+  h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  h1 .image img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    mix-blend-mode: multiply; 
+  }
+  
+  /* Input and List styling */
+  input[type="text"] {
+    width: 90%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    background: #f2f2f2;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+  }
+  #add_btn{
+    padding: 8px;
+    background-color: blue;
+    color: white;
+    width: 13rem;
+    cursor: pointer;
+  }
+  .item {
+    display: flex;                      /* make text + button appear in one line */
+    justify-content: space-between;     /* text left, button right */
+    align-items: center;                /* vertically center both */
+    background: #f2f2f2;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border-radius: 6px;
+    font-size: 1rem;
+  }
+  
+  .item button {
+    background: #ff6b6b;                /* red delete button */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .item button:hover {
+    background: #ff4c4c;                /* slightly darker on hover */
+  }
+  .done{
+    text-decoration: line-through;
+    background: #ccc;
+  }

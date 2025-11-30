@@ -1,0 +1,77 @@
+/* Reset default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Center everything on the screen */
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Main container */
+  .container {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(6px);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Left section (tiers) */
+  .tier_section {
+
+  }
+  
+  /* Individual draggable divs */
+  .div_section_A {
+    background: white;
+    padding: 11px 8px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: grab;
+    font-weight: 500;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin: 4px;
+    height: 60px;
+  }
+  
+  .div_section_A:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Right section (drop area) */
+  .non_tier_section {
+    display: flex;
+    gap: 1rem;
+    width: 250px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.4);
+    border: 2px dashed white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    font-weight: 600;
+    text-align: center;
+  }
+  .tier_section,
+.non_tier_section {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+  
+  

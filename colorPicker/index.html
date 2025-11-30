@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Picker</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body>
+  <div class="main">
+    <div class="colour_component">
+      <input type="color" id="color" />
+    </div>
+
+    <div class="button_component">
+      <button id="randomBtn">Generate Random</button>
+
+      <div class="colour_value">
+        <div class="value_box">
+          <h3>HEX</h3>
+          <p id="hexValue">#ffffff</p>
+        </div>
+
+        <div class="value_box">
+          <h3>RGB</h3>
+          <p id="rgbValue">rgb(255, 255, 255)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

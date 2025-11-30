@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <div class="main">
+    <div class="categories">
+      <div class="grosries">
+        <h1>Groceries</h1>
+        <p id="groceriesValue">value</p>
+      </div>
+      <div class="shopping">
+        <h1>Shopping</h1>
+        <p id="shoppingValue">value</p>
+      </div>
+      <div class="medical">
+        <h1>Medical</h1>
+        <p id="medicalValue">value</p>
+      </div>
+      <div class="food">
+        <h1>Food</h1>
+        <p id="foodValue">value</p>
+      </div>
+      <div class="other">
+        <h1>Others</h1>
+        <p  id="otherValue">value</p>
+      </div>
+    </div>
+
+    <footer>
+      <button id="btn">Add Expense</button>
+      <button id="reset">reset</button>
+    </footer>
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay"></div>
+
+  <!-- Details Popup -->
+  <div class="details">
+    <p>Enter your expense</p>
+    <input type="number" placeholder="Amount" id="Amount" />
+    <label for="categories">Choose category</label>
+    <select id="categories">
+      <option value="groceries">Groceries</option>
+      <option value="shopping">Shopping</option>
+      <option value="medical">Medical</option>
+      <option value="food">Food</option>
+      <option value="other">Other</option>
+    </select>
+    <div class="btns">
+      <button id="addExpense">Add</button>
+      <button id="close">Cancel</button>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>

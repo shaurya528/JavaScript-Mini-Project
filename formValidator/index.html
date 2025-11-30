@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validation</title>
+  <link rel="stylesheet" href="./indx.css">
+</head>
+<body>
+  <div class="main">
+    <div class="name">
+      <div>
+        <label for="firstname">First name</label>
+        <input type="text" name="first_name" id="firstname"class="first">
+        <p class="first_name_para hide">first name is not blank</p>
+      </div>
+      <div>
+        <label for="lastname">Last name</label>
+        <input type="text" name="second_name" id="lastname" class="first">
+         <p class="first_name_para hide">last name is not blank</p>
+      </div>
+    </div>
+
+    <label for="username">Username</label>
+    <input type="text" name="username" id="username">
+    <p id="username_Para" class="hide">*username is greater than 6 digit </p>
+
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email">
+    <p id="emailpara" class="hide">*enter a valid email</p>
+
+    <label for="password">Password</label>
+    <input type="password" name="password" id="password">
+        <p id="pass_para" class="hide">*please enter a valid password</p>
+
+
+    <label for="number">Number</label>
+    <input type="number" name="number" id="number">
+            <p id="num_para" class="hide">*please enter a valid number</p>
+
+
+    <div class="gender">
+        <span>Gender:</span>
+      <input type="checkbox" id="male">
+      <label for="male">Male</label>
+
+      <input type="checkbox" id="female">
+      <label for="female">Female</label>
+    </div>
+
+    <div class="question">
+      <p>18 + 19 = </p>
+      <input type="number"id="answer">
+     
+    </div>
+     <p id="answer_para" class="hide">*invalid answer</p>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

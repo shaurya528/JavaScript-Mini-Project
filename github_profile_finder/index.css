@@ -1,0 +1,124 @@
+/* ==== Global Styles ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0d1117, #161b22);
+  color: #c9d1d9;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ==== Main Card ==== */
+.main {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.main:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* ==== Search Bar ==== */
+.searchBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.searchBar input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #f0f6fc;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.searchBar input:focus {
+  border-color: #238636;
+  box-shadow: 0 0 5px #238636;
+}
+
+.searchBar button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #238636;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.searchBar button:hover {
+  background-color: #2ea043;
+  transform: scale(1.05);
+}
+
+/* ==== Profile Section ==== */
+.profile_section {
+  margin-top: 20px;
+  padding: 20px;
+  border-top: 1px solid #30363d;
+  color: #c9d1d9;
+  text-align: left;
+}
+
+
+.profile_section .profile-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #0d1117;
+  border-radius: 12px;
+  border: 1px solid #30363d;
+  transition: 0.3s;
+}
+
+.profile_section .profile-card:hover {
+  background: #21262d;
+  transform: translateY(-3px);
+}
+
+.profile_section img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #238636;
+}
+
+.profile_section h2 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.profile_section p {
+  font-size: 14px;
+  color: #8b949e;
+}
+.hide{
+  display: none;
+}

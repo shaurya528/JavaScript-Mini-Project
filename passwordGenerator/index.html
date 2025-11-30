@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Random Password Generator</title>
+</head>
+<body>
+<div class="container">
+<h1>Password Generator</h1>
+<div class="inputbox">
+    <input type="text" id="passBox">
+   
+</div>
+<input type="range" min="4" max="20" value="8" id="range">
+<div class="row">
+    <p class="passowrd-length">Password Length </p>
+    <span id="Password-value">8</span>
+    
+</div>
+<div class="row">
+    
+    <label for="lowercase">lowercase</label>
+    <input type="checkbox" name="lowercase" id="lowercase" checked>
+</div>
+<div class="row">
+    
+    <label for="uppercase">uppercase</label>
+    <input type="checkbox" name="uppercase" id="uppercase" checked>
+</div>
+<div class="row">
+    
+    <label for="Number">Number</label>
+    <input type="checkbox" name="Number" id="Number" checked>
+</div>
+<div class="row">
+    
+    <label for="Symbol">Symbol</label>
+    <input type="checkbox" name="Symbol" id="Symbol" checked>
+</div>
+<button id="btn">Generate Password</button>
+</div>
+
+
+<script src="./scipts.js"></script>
+</body>
+</html>

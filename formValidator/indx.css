@@ -1,0 +1,108 @@
+/* Reset some default browser styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Center the form on the screen */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* Main form container */
+.main {
+  background: #fff;
+  width: 400px;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Name inputs side by side */
+.name {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+/* Labels and inputs */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Input focus effects */
+input:focus {
+  border-color: #2575fc;
+  outline: none;
+  box-shadow: 0 0 4px rgba(37, 117, 252, 0.3);
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+.question {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  margin-top: 1rem;
+  background: #f8f9fa;
+  padding: 0.8rem;
+  border-radius: 6px;
+  font-weight: 500;
+  color: #444;
+  text-align: center;
+}
+
+/* Make it responsive */
+@media (max-width: 480px) {
+  .main {
+    width: 90%;
+    padding: 1.5rem;
+  }
+
+  .name {
+    flex-direction: column;
+  }
+}
+.gender{
+    display: flex;
+    gap:5px;
+    text-align: center;
+    align-items: center;
+}
+#answer{
+    width: 60px;
+    margin-top: 12px;
+}
+.hide{
+    display: none;
+}
+.unhide{
+    display: block;
+    color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}

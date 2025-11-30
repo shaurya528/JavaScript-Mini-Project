@@ -1,0 +1,103 @@
+/* Import a modern digital font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background with smooth linear gradient */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Orbitron', sans-serif;
+  color: #ffffff;
+}
+
+/* Center container */
+.container {
+  text-align: center;
+}
+
+h1 {
+  color: #fff;
+  margin-bottom: 50px;
+  font-size: 2.2rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+/* Main clock box */
+.clock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px 60px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+/* Each time section */
+.time-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 15px;
+}
+
+.time-box span {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #00ffff;
+  text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+}
+
+.time-box p {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #d1d1d1;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Colons styling */
+.colon {
+  font-size: 4rem;
+  margin: 0 10px;
+  color: #ffffff;
+  opacity: 0.7;
+}
+
+/* Animation for glow pulse */
+@keyframes glowPulse {
+  from {
+    text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+  }
+  to {
+    text-shadow: 0 0 40px #00ffff, 0 0 80px #00ffff;
+  }
+}
+
+.time-box span {
+  animation: glowPulse 1.5s ease-in-out infinite alternate;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .time-box span {
+    font-size: 3rem;
+  }
+  .clock {
+    padding: 25px 30px;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+}

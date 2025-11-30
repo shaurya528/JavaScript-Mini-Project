@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("https://images.steamusercontent.com/ugc/1053227062935074487/E1A9E790D3B6EBDE32EC4142B1F23C30723A5AE8/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  overflow: hidden;
+}
+
+/* main container will hold sidebar + footer quiz */
+.main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* welcome section (centered) */
+.welcome_section {
+  border: 1px solid #fff;
+  padding: 20px;
+  height: 8rem;
+  justify-content: center;
+  align-items: center;
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#name {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #007bff;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #333;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+#start {
+  background-color: rgb(123, 122, 55);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+#start:hover {
+  background-color: #e0c342;
+  color: black;
+}
+
+/* LEFT SIDE — Prize money section */
+.prize_money {
+  width: 20%;
+  background: rgba(0, 0, 0, 0.6);
+  border-right: 2px solid gold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.level {
+  list-style: none;
+  width: 100%;
+}
+
+.level li {
+  padding: 10px 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 1.2rem;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Highlight the current level */
+.level li.active {
+  background: gold;
+  color: black;
+  font-weight: bold;
+  box-shadow: 0 0 10px gold;
+}
+
+/* QUIZ AREA — fixed at bottom */
+.quizeArea {
+  position: absolute;
+  bottom: 0;
+  left: 20%; /* leaves space for prize_money sidebar */
+  width: 80%;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 25px;
+  border-top: 3px solid gold;
+  border-radius: 20px 20px 0 0;
+}
+
+.questionArea {
+  margin-bottom: 20px;
+}
+
+.question h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.options button {
+  padding: 15px;
+  font-size: 1.2rem;
+  background: #1a1a1a;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .3s, color .3s, transform 0.2s;
+}
+
+.options button:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Utility classes */
+.hide {
+  display: none;
+}
+
+.unhide {
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .prize_money {
+    width: 30%;
+  }
+
+  .quizeArea {
+    left: 30%;
+    width: 70%;
+  }
+
+  .options {
+    grid-template-columns: 1fr;
+  }
+}
+.level li.active {
+  background-color: gold;
+  color: black;
+  font-weight: bold;
+}
+.after {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: 1.8rem;
+}
+
+.para {
+  background-color: gold;
+  color: black;
+  padding: 20px 40px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.play{
+   padding: 15px;
+  font-size: 1.2rem;
+  background: #1a1a1a;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .3s, color .3s, transform 0.2s;
+}

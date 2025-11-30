@@ -1,0 +1,124 @@
+/* ---------- Global Styles ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e2f, #252542, #191933);
+    color: #fff;
+  }
+  
+  /* ---------- Container ---------- */
+  .container {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 360px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    transition: 0.3s ease;
+  }
+  
+  .container:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* ---------- Title ---------- */
+  h1 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #00eaff, #007bff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  /* ---------- Input Box ---------- */
+  .inputbox {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+  
+  .inputbox input {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    text-align: center;
+    color: #00eaff;
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  /* ---------- Slider ---------- */
+  input[type="range"] {
+    width: 100%;
+    margin: 15px 0;
+    accent-color: #00eaff;
+    cursor: pointer;
+  }
+  
+  /* ---------- Rows (checkboxes & labels) ---------- */
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 8px 0;
+    font-size: 0.95rem;
+    color: #cfcfcf;
+  }
+  
+  .row label {
+    cursor: pointer;
+  }
+  
+  .row input[type="checkbox"] {
+    transform: scale(1.2);
+    cursor: pointer;
+    accent-color: #00eaff;
+  }
+  
+  /* ---------- Button ---------- */
+  button {
+    width: 100%;
+    padding: 12px 0;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #00eaff, #007bff);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  button:hover {
+    background: linear-gradient(135deg, #007bff, #00eaff);
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 234, 255, 0.5);
+  }
+  
+  /* ---------- Password Length Display ---------- */
+  #Password-value {
+    font-weight: bold;
+    color: #00eaff;
+  }
+  
+  /* ---------- Responsive ---------- */
+  @media (max-width: 420px) {
+    .container {
+      width: 90%;
+      padding: 30px 20px;
+    }
+  }
+  

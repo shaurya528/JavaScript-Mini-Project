@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tier_section">
+            <div class="div_section_A" draggable="true">
+                <p class="para">hii i am a boy</p>
+            </div>
+            <div class="div_section_A" draggable="true">
+                <p class="para">hii i am a boy</p>
+            </div>
+            <div class="div_section_A" draggable="true">
+                <p class="para">hii i am a boy</p>
+            </div>
+
+        </div>
+        <div class="non_tier_section" draggable="true">
+
+        </div>
+    </div>
+    <script>
+       const dragable = document.querySelectorAll(".div_section_A");
+       const dropzone = document.querySelectorAll(".non_tier_section, .tier_section");
+       
+       //add drag start and end
+
+       dragable.forEach((item)=>{
+        item.addEventListener("dragstart",()=>{
+            item.classList.add("dragging");
+            setTimeout(()=>{item.style.display="none"},0)
+        })
+
+        item.addEventListener("dragend",()=>{
+            item.classList.remove("dragging")
+            item.style.display="block"
+        })
+       });
+
+       dropzone.forEach((zone)=>{
+        zone.addEventListener("dragover",(e)=>{
+         e.preventDefault();
+         zone.classList.add("dragover")
+         
+       })
+       zone.addEventListener("dragleave",()=>{
+        zone.classList.remove("dragover")
+         
+       })
+       zone.addEventListener("drop",(e)=>{
+         e.preventDefault();
+         const dragitem = document.querySelector(".dragging")
+         zone.appendChild(dragitem);
+         zone.classList.remove("dragging")
+
+       })
+       })
+       
+         
+
+    </script>
+</body>
+</html>
